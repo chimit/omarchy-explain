@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "chimit.explain",
+  "name": "Explain",
+  "version": "1.0.0",
+  "author": "chimit",
+  "license": "MIT",
+  "description": "Translate and explain selected text using local AI agents",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Explain",
+    "description": "Translate and explain text",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
