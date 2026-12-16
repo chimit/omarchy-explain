@@ -2,6 +2,8 @@
 
 Explain translates text from the Omarchy bar. Select a word or phrase in any app and press a shortcut: a panel opens with the translation, pronunciation and usage examples, and closes with Escape.
 
+<img src="preview.png" alt="Explain panel translating the Latin phrase “Sapienti sat” into English" width="400">
+
 It's meant for quick lookups while you read or write in another language, without switching to a separate app. Translations come from an AI agent you already use, Codex, Claude Code or OpenCode, so there's no separate translation service or API key. The prompt is editable, so you can change what the answer contains.
 
 Explain is inspired by [EasyDict](https://github.com/tisfeng/Easydict) for macOS.
